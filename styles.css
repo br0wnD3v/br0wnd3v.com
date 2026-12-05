@@ -58,7 +58,7 @@ h1{font:bold clamp(48px,6.2vw,116px)/1.02 var(--sans);letter-spacing:-.075em;whi
 .statement>span{color:var(--muted)}
 .intro{font-size:1.125rem;line-height:1.75;max-width:62ch;color:var(--muted)}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:23px;padding:13px 17px;border:1px solid var(--rule);box-shadow:0 2px 0 var(--rule);background:var(--panel);color:var(--ink);font:0.875rem var(--mono);text-decoration:none;border-radius:3px;transition:transform .15s}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:23px;padding:13px 17px;border:1px solid var(--rule);box-shadow:0 2px 0 var(--rule);background:var(--panel);color:var(--ink);font:0.875rem/1.2143 var(--mono);text-decoration:none;border-radius:3px;transition:transform .15s}
 .button.primary{background:var(--ink);border-color:var(--ink);color:var(--bg);box-shadow:0 2px 0 var(--muted)}
 .button:hover{transform:translateY(-2px)}
 .availability{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:22px;font-size:0.875rem;color:var(--muted)}
